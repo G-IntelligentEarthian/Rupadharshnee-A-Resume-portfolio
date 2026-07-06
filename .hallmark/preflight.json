@@ -1,0 +1,10 @@
+{
+  "date": "2026-07-06",
+  "framework": "vanilla HTML",
+  "font_stack": "none detected before build",
+  "palette": "none detected before build",
+  "motion": "motion-cut before build",
+  "spacing": "none detected before build",
+  "preserve": [],
+  "introduce": ["tokens.css", "Portfolio Grid macrostructure", "Garden theme", "N6 masthead", "Ft6 letter close"]
+}
